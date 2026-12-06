@@ -1,6 +1,6 @@
 import glob
 from pathlib import Path
-files = glob.glob('./*gpx')
+files = sorted(glob.glob('./*gpx'))
 
 
 for f in files:
