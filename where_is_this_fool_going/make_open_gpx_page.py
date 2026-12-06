@@ -21,8 +21,8 @@ def compress(gpxfile, min_dist_m = 60):
         f.write(gpx.to_xml())
         
         
-gpxs = glob.glob('./gpxs/*.gpx')
-gpxs=gpxs[:3]
+gpxs = glob.glob('./__gpxs__/*.gpx')
+gpxs=gpxs
 for g in gpxs:
     compress(g)
     
