@@ -23,8 +23,8 @@ def compress(gpxfile, min_dist_m = 60):
         
 gpxs = glob.glob('./__gpxs__/*.gpx')
 gpxs=gpxs
-for g in gpxs:
-    compress(g)
+#for g in gpxs:
+#    compress(g)
     
     
 def url_builder(gpxs):
@@ -35,7 +35,7 @@ def url_builder(gpxs):
     url= url_start
     for g in gpxs[1:]:
         #url = url + "%22%2C%22%20https%3A%2F%2Frdspt.com%2Finlawsgravel%2Fgpxs%2F%s.gpx"%g
-        url = url + urllib.parse.quote(""""," https://rdspt.com/where_is_this_fool_going/gpxs_subsampled/%s.gpx"""%os.path.basename(g))
+        url = url + urllib.parse.quote(""""," https://rdspt.com/where_is_this_fool_going/gpxs_subsampled/%s"""%os.path.basename(g))
         
     url_end ="%22%5D#10.31/38/-122"
     
